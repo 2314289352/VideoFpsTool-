@@ -1,7 +1,7 @@
 # VideoFpsTool / 视频帧率转换器
 
 > A lightweight, zero-dependency Windows GUI tool for batch changing video frame rates with FFmpeg — built as a single **164 KB** executable.  
-> 一款轻量、零依赖的 Windows 图形化视频帧率批量转换工具（基于 FFmpeg），单文件仅 **164 KB**，双击即用。
+> 一款轻量、零依赖的 Windows 图形化视频帧率批量转换工具.exe（基于 FFmpeg），单文件仅 **164 KB**，双击即用。
 
 <img width="1350" height="902" alt="界面预览" src="https://github.com/user-attachments/assets/0e758d16-b53c-4d8f-8f71-70d46532de88" />
 
